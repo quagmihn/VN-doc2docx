@@ -1,0 +1,588 @@
+# VN-Doc2Docx — Advanced Skill Orchestration and Long-Term Autonomous Development
+
+Continue implementing the previously specified VN-Doc2Docx project.
+
+Project root:
+
+`~/Project/vn-doc2Docx`
+
+All previously established research objectives, technical requirements, three-model architectures, improvement functions, datasets, training pipelines, evaluation metrics, fusion requirements, and acceptance criteria remain mandatory.
+
+Do not replace or simplify the original project specification.
+
+## 1. Discover and verify installed skills
+
+Inspect all currently available Codex skills, installed plugins, skill directories, and SKILL.md files.
+
+I have installed the following skill collections:
+
+- Superpowers.
+- Graphify.
+- Ponytail.
+- UI/UX Pro Max.
+- Agent Skills.
+
+Identify their actual registered names, versions, capabilities, activation methods, dependencies, and instructions.
+
+Do not assume that a skill collection has a particular command or skill identifier.
+
+Read the actual SKILL.md instructions before using each selected skill.
+
+Verify which skills are functional.
+
+If a skill is unavailable or incompatible, record the issue and continue using the remaining available skills.
+
+Do not reinstall or modify existing global skills unnecessarily.
+
+Create a skill inventory in:
+
+`docs/SKILL_INVENTORY.md`
+
+## 2. Establish persistent project orchestration
+
+Create or safely update the root `AGENTS.md`.
+
+Preserve existing valid project instructions.
+
+AGENTS.md must define:
+
+- Project objectives.
+- Research requirements.
+- Architecture constraints.
+- Skill activation policy.
+- Skill precedence.
+- Development workflow.
+- Testing requirements.
+- Documentation requirements.
+- Dataset integrity rules.
+- Research reproducibility rules.
+- Definition of Done.
+- Git workflow.
+- Long-term context recovery procedures.
+
+Ensure future Codex sessions can resume development without requiring the user to repeat the entire project specification.
+
+Save the previous detailed project requirements into:
+
+`docs/PROJECT_SPECIFICATION.md`
+
+Do not invent requirements that conflict with the original specification.
+
+## 3. Skill orchestration and precedence
+
+Use skills selectively according to the current task.
+
+### Superpowers — Primary engineering workflow
+
+Use the applicable Superpowers skills as the primary software development methodology.
+
+Apply available capabilities for:
+
+- Requirements analysis.
+- Brainstorming.
+- Architecture design.
+- Writing implementation plans.
+- Test-driven development.
+- Systematic debugging.
+- Executing plans.
+- Independent code review.
+- Verification before completion.
+- Subagent-driven development when supported.
+
+The project specification has already been provided.
+
+Do not repeatedly ask the user to reconfirm established requirements.
+
+For reversible, low-risk implementation decisions, select a reasonable approach, document the decision, and proceed.
+
+For major irreversible or destructive decisions, preserve existing data and obtain authorization when required.
+
+### Graphify — Architecture and context intelligence
+
+Use Graphify to understand the project architecture and reduce unnecessary repeated repository scanning.
+
+Generate or update the repository knowledge graph when appropriate.
+
+Use the graph to analyze:
+
+- Python module dependencies.
+- Model architecture relationships.
+- Training and evaluation flows.
+- Dataset adapter dependencies.
+- Intermediate document representation.
+- Model inference dependencies.
+- Fusion dependencies.
+- Exporter dependencies.
+- UI and backend integration.
+- Test coverage relationships.
+
+Use the graph before modifying highly connected modules.
+
+Perform impact analysis before changing shared interfaces.
+
+Refresh the graph after major milestones and structural refactoring.
+
+Treat the graph as an aid, not as a replacement for reading relevant source code and tests.
+
+Exclude large datasets, pretrained checkpoints, virtual environments, generated binary artifacts, and secrets from graph processing.
+
+Do not transmit private datasets or document content to external services without authorization.
+
+### Ponytail — Complexity and maintainability control
+
+Use Ponytail principles during implementation and review to avoid unnecessary complexity.
+
+Prioritize:
+
+- Simple, readable implementations.
+- Minimal necessary dependencies.
+- Reusable modules.
+- Clear function boundaries.
+- Removal of dead code.
+- Avoidance of speculative abstractions.
+- Avoidance of unnecessary design patterns.
+- Small, meaningful code changes.
+- Practical solutions over overengineering.
+
+However, Ponytail must never remove or reduce mandatory academic research components.
+
+Preserve:
+
+- All three independent neural network models.
+- Explicit PyTorch architectures.
+- Baseline and improved variants.
+- Mathematical loss formulations.
+- Custom differentiable improvement functions.
+- Independent training and evaluation.
+- Ablation studies.
+- Confidence calibration.
+- Adaptive fusion.
+- Research reproducibility.
+- Required tests.
+- Comprehensive technical documentation.
+
+Do not replace research implementations with simplistic API wrappers.
+
+Optimize implementation complexity without reducing scientific value.
+
+### Agent Skills — Supplementary engineering quality
+
+Inspect the actual installed Agent Skills collection.
+
+Select relevant skills for:
+
+- Requirements and specification quality.
+- Implementation planning.
+- Python engineering.
+- Testing.
+- Security.
+- Dependency management.
+- Performance optimization.
+- Documentation.
+- Code review.
+- Release readiness.
+
+Avoid duplicating Superpowers workflows.
+
+When two skills cover the same task, select one primary workflow and use the other only for missing quality checks.
+
+### UI/UX Pro Max — User experience and design system
+
+Use UI/UX Pro Max for the local user interface.
+
+Design a professional Vietnamese document reconstruction workspace.
+
+Do not allow UI requirements to change the scientific model architectures or training logic unnecessarily.
+
+Create a consistent design system containing:
+
+- Typography.
+- Color palette.
+- Spacing.
+- Component hierarchy.
+- Accessible interaction states.
+- Loading states.
+- Error states.
+- Responsive layouts.
+- Light and dark appearance when feasible.
+
+The user interface should resemble a professional document processing application rather than a generic chatbot or decorative dashboard.
+
+Support:
+
+- Multiple document image uploads.
+- Page thumbnails.
+- Drag-and-drop page reordering.
+- Original image preview.
+- Reconstructed document preview.
+- Bounding-box visualization.
+- OCR confidence inspection.
+- Uncertain text highlighting.
+- Manual OCR corrections.
+- Layout inspection.
+- Automatic page ordering.
+- Model processing progress.
+- DOCX and PDF export.
+- Local AI configuration.
+- Inference profile selection.
+
+Create UI design documentation in:
+
+`docs/UI_DESIGN.md`
+
+Use the simplest frontend architecture that genuinely satisfies the required user experience.
+
+Do not introduce a complex frontend stack merely for visual appearance.
+
+### Conflict resolution
+
+Apply the following precedence:
+
+1. Explicit user requirements.
+2. Scientific correctness and research integrity.
+3. Safety, privacy, and data preservation.
+4. Existing project architecture and validated interfaces.
+5. Superpowers development methodology.
+6. Relevant supplementary Agent Skills.
+7. Graphify architecture guidance.
+8. Ponytail simplicity principles.
+9. UI/UX design preferences.
+
+Do not mechanically execute conflicting skill instructions.
+
+Record significant conflicts and their resolutions.
+
+## 4. Create a project-specific orchestration skill
+
+Create a local reusable skill, if supported by the installed Codex version:
+
+`.agents/skills/vn-doc2docx-orchestrator/SKILL.md`
+
+The skill must have valid metadata and a clear description.
+
+Its responsibility is to:
+
+- Restore project context.
+- Determine the current milestone.
+- Select applicable installed skills.
+- Analyze dependencies.
+- Execute implementation.
+- Verify correctness.
+- Update project memory.
+- Record blockers.
+- Continue to the next feasible task.
+
+The orchestration skill must not recursively activate itself.
+
+Keep the skill concise and reference supporting documentation when needed.
+
+Do not copy the entire contents of all installed skills into AGENTS.md or the orchestration skill.
+
+If the installed Codex version uses a different supported project skill location, use the correct location and document it.
+
+## 5. Persistent project memory
+
+Create and maintain the following files:
+
+`docs/PROJECT_SPECIFICATION.md`
+
+The authoritative project requirements.
+
+`docs/PROJECT_STATE.md`
+
+Current implementation status, completed milestones, active tasks, blockers, and next actions.
+
+`docs/ARCHITECTURE.md`
+
+Current architecture, module responsibilities, data flow, model interfaces, and dependencies.
+
+`docs/DECISIONS.md`
+
+Important architectural and scientific decisions with their rationale and alternatives.
+
+`docs/ROADMAP.md`
+
+Milestones, implementation priorities, dependencies, and acceptance criteria.
+
+`docs/EXPERIMENT_LOG.md`
+
+Actually executed experiments, configurations, seeds, datasets, metrics, and checkpoint references.
+
+`docs/TEST_REPORT.md`
+
+Actual test commands, results, failures, and known limitations.
+
+`docs/KNOWN_ISSUES.md`
+
+Known bugs, missing functionality, technical debt, and research limitations.
+
+`docs/SESSION_HANDOFF.md`
+
+A concise context recovery document for the next Codex session.
+
+Update these files when meaningful changes occur.
+
+Do not duplicate all information across multiple files.
+
+Maintain a single authoritative source for each type of information.
+
+Do not invent completed tasks, experiments, or test results.
+
+## 6. Autonomous milestone execution
+
+Organize development into the following milestones:
+
+### M0 — Project foundation
+
+- Inspect the actual project directory and environment.
+- Verify installed skills.
+- Establish AGENTS.md.
+- Create project memory.
+- Initialize architecture and implementation plans.
+- Configure the Python environment.
+
+### M1 — Dataset and preprocessing infrastructure
+
+- Implement dataset adapters.
+- Implement Unicode normalization.
+- Implement data validation.
+- Implement synthetic document generation.
+- Implement document-level data splitting.
+- Create synthetic test fixtures.
+- Verify dataset paths and download references.
+
+### M2 — Vietnamese OCR model
+
+- Implement baseline architecture.
+- Implement improved architecture.
+- Implement Vietnamese diacritic-aware loss.
+- Implement independent training.
+- Implement evaluation.
+- Verify forward and backward propagation.
+- Execute baseline and improved smoke-training tests.
+
+### M3 — Document layout model
+
+- Implement baseline architecture.
+- Implement improved architecture.
+- Implement structure consistency loss.
+- Implement layout and style prediction.
+- Implement independent training and evaluation.
+- Test bounding boxes, reading order, and partial annotation masks.
+
+### M4 — Document page ordering model
+
+- Implement baseline architecture.
+- Implement improved multimodal architecture.
+- Implement semantic order consistency loss.
+- Implement valid permutation decoding.
+- Implement independent training and evaluation.
+- Test variable page counts and shuffled input.
+
+### M5 — Adaptive multi-model fusion
+
+- Define the intermediate document representation.
+- Implement confidence calibration.
+- Implement fixed and optimized fusion weights.
+- Implement adaptive gating.
+- Implement optional local AI evaluation.
+- Verify compatibility among model checkpoints.
+- Test invalid and contradictory predictions.
+
+### M6 — Reconstruction and export
+
+- Implement complete inference pipeline.
+- Reconstruct document structure.
+- Implement DOCX export.
+- Implement searchable PDF export.
+- Verify editable text and tables.
+- Verify Vietnamese Unicode round-trip correctness.
+
+### M7 — Professional user interface
+
+- Apply UI/UX Pro Max.
+- Create the design system.
+- Implement document processing workspace.
+- Implement page ordering and correction interfaces.
+- Implement confidence visualization.
+- Test interaction flows and accessibility.
+
+### M8 — Research and integration
+
+- Implement end-to-end evaluation.
+- Implement ablation experiment runners.
+- Implement reproducibility tools.
+- Perform integration testing.
+- Perform performance profiling.
+- Document scientific limitations.
+
+### M9 — Final quality assurance
+
+- Perform full repository review.
+- Resolve critical defects.
+- Verify all acceptance criteria.
+- Refresh the architecture graph.
+- Update all research documentation.
+- Provide a complete delivery report.
+
+## 7. Development cycle for each milestone
+
+For every milestone:
+
+1. Recover relevant project context.
+2. Inspect the actual working tree.
+3. Identify the appropriate skills.
+4. Analyze affected dependencies using Graphify when useful.
+5. Create a focused implementation plan.
+6. Define acceptance criteria.
+7. Write relevant tests.
+8. Implement the functionality.
+9. Execute tests and diagnose failures.
+10. Apply Ponytail maintainability review.
+11. Apply supplementary Agent Skills quality checks.
+12. Perform integration verification.
+13. Update documentation and project state.
+14. Create a meaningful local Git checkpoint when appropriate.
+15. Continue to the next feasible milestone.
+
+Do not stop after writing a plan.
+
+Do not stop after creating empty file scaffolding.
+
+Do not stop after completing only the first model.
+
+Continue through all feasible milestones without waiting for repeated user instructions.
+
+If the context window becomes constrained, update SESSION_HANDOFF.md before context loss.
+
+If interrupted, resume from the last verified milestone in the next session.
+
+## 8. Research-specific quality gates
+
+Every primary model must pass the following checks before being marked implemented:
+
+- Explicit torch.nn.Module architecture.
+- Valid forward pass.
+- Correct input and output dimensions.
+- Finite loss values.
+- Valid backward propagation.
+- Nonzero gradients for intended parameters.
+- Baseline mode.
+- Improved mode.
+- Improvement function integrated into actual training.
+- Independent training entry point.
+- Independent evaluation entry point.
+- Checkpoint save and reload.
+- Deterministic miniature test where practical.
+- Documented mathematical formulation.
+- Actual smoke-training verification.
+
+Do not treat code compilation as sufficient evidence of correctness.
+
+For Model 1, verify Vietnamese Unicode, diacritics, sequence masks, and transcription metrics.
+
+For Model 2, verify bounding-box validity, reading-order relationships, style targets, and missing-label masks.
+
+For Model 3, verify permutation equivariance where applicable, valid output permutations, absence of metadata leakage, and robustness to shuffled input.
+
+For fusion, verify normalized coefficients, calibrated confidence, valid candidate selection, and independence from final test-set optimization.
+
+All claims of accuracy improvement require real experimental evidence.
+
+## 9. Testing and security
+
+Use pytest and other appropriate local testing tools.
+
+Test both normal and failure scenarios.
+
+Never fabricate test output.
+
+Use synthetic fixtures while real datasets are unavailable.
+
+Clearly distinguish:
+
+- IMPLEMENTED.
+- SMOKE TEST PASSED.
+- INTEGRATION TEST PASSED.
+- REAL DATA TRAINED.
+- REAL DATA EVALUATED.
+- BLOCKED.
+- NOT RUN.
+
+Ensure local document processing does not expose user data.
+
+Validate uploaded images and file paths.
+
+Apply resource limits to prevent accidental memory exhaustion.
+
+Do not load untrusted serialized checkpoints unsafely.
+
+Do not commit credentials, user documents, large datasets, or private training data.
+
+## 10. Git and working directory integrity
+
+All implementations must be written into:
+
+`~/Project/vn-doc2Docx`
+
+Do not leave the final implementation exclusively in temporary worktrees or experimental directories.
+
+If a skill uses Git worktrees, integrate completed and verified changes back into the intended project branch.
+
+Inspect git status and git diff before concluding a milestone.
+
+Never discard unrelated user changes.
+
+Create local commits for logically complete milestones when appropriate.
+
+Do not force-push, reset user history, or publish private code without authorization.
+
+Verify that the actual root project contains the final tested implementation.
+
+## 11. Resource awareness
+
+Detect the actual GPU, VRAM, CPU, RAM, storage, CUDA compatibility, and Python environment.
+
+Use hardware-appropriate configurations.
+
+Prioritize lightweight smoke tests before expensive training.
+
+Do not automatically launch full-scale training on large datasets.
+
+Do not download large datasets or model weights without a deliberate, documented download action.
+
+The absence of real datasets must not block implementation, synthetic testing, architecture development, or documentation.
+
+## 12. Final verification
+
+Before declaring completion:
+
+- Inspect all three model implementations.
+- Verify actual training and evaluation entry points.
+- Verify the three custom improvement functions.
+- Verify dataset adapters.
+- Verify fusion.
+- Verify the end-to-end pipeline.
+- Verify DOCX and PDF export.
+- Verify UI functionality.
+- Execute the relevant test suite.
+- Review the architecture graph.
+- Verify actual files in the project root.
+- Update all project memory documents.
+- Report unresolved blockers truthfully.
+
+Provide a final Vietnamese report that includes:
+
+- Skills actually used and their roles.
+- Completed milestones.
+- Created and modified files.
+- Actual test results.
+- Actual experimental results, if any.
+- Research limitations.
+- Remaining blockers.
+- Commands for installation, training, evaluation, and inference.
+- Recommended next actions.
+
+Do not describe a model as trained or an improvement as scientifically validated unless real evidence exists.
+
+Begin by inspecting the current project and installed skills, then establish the orchestration infrastructure and continue implementing the project immediately.

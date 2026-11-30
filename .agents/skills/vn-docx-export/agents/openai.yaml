@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xuất tài liệu VN-Doc2Docx"
+  short_description: "Kiểm tra DOCX chỉnh sửa và PDF tìm kiếm được"
+  default_prompt: "Dùng $vn-docx-export để xác minh văn bản và bảng trong DOCX và PDF."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Đánh giá VN-Doc2Docx"
+  short_description: "Kiểm tra dữ liệu, huấn luyện và chỉ số"
+  default_prompt: "Dùng $vn-docx-evaluation để rà soát split và mức bằng chứng của kết quả CER."

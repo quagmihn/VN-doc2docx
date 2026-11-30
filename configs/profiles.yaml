@@ -1,0 +1,24 @@
+lite:
+  batch_size: 2
+  page_size: [128, 160]
+  line_width: 320
+  workers: 0
+  grad_accum: 2
+  amp: true
+  cpu_threads: 2
+balanced:
+  batch_size: 4
+  page_size: [256, 320]
+  line_width: 640
+  workers: 2
+  grad_accum: 2
+  amp: true
+  cpu_threads: 4
+research:
+  batch_size: 8
+  page_size: [384, 480]
+  line_width: 1024
+  workers: 4
+  grad_accum: 4
+  amp: true
+  cpu_threads: 6

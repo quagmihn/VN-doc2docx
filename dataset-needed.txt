@@ -1,0 +1,129 @@
+DANH MỤC DỮ LIỆU VN-DOC2DOCX
+Đối chiếu tài liệu nhà phát hành ngày 2026-11-30. Chưa tải hay kiểm tra payload.
+Giữ dữ liệu nguồn trong data/private/ và manifest/đầu ra trong outputs/datasets/.
+Với mỗi lần nhập, ghi URL, revision hoặc checksum bản tải, điều khoản, ánh xạ nhãn,
+phiên bản công cụ, seed và ID nhóm theo split. Giữ split chính thức khi có. Chia theo
+tài liệu, người viết hoặc nhóm nguồn trước khi crop/augmentation. Kiểm tra giao ID
+giữa các split và giữa những bộ có thể dùng chung nguồn.
+
+01  VietHTR-Line | OCR chữ viết tay dòng
+    https://huggingface.co/datasets/5CD-AI/VietHTR-Line
+    Cần xin quyền trên Hugging Face. Nhà phát hành công bố CC BY-NC-ND 4.0.
+    Parquet có image, text và split train/test cố định, tách theo trang gốc theo
+    dataset card. Xuất ảnh nhúng thành file trước khi import. Card chỉ mô tả hai
+    trường nên cần provenance của nhà phát hành nếu đánh giá chống rò rỉ ở cấp
+    tài liệu/người viết hoặc cần chia validation. Giữ test chính thức.
+    Thư mục nguồn data/private/viethtr-line/.
+
+02  Viet-Handwriting-OCR | OCR chữ viết tay dòng
+    https://huggingface.co/datasets/5CD-AI/Viet-Handwriting-OCR
+    URL trên trả HTTP 401 khi kiểm tra ẩn danh. Schema và quyền bản gốc chưa xác minh.
+    https://huggingface.co/datasets/5CD-AI/Viet-Handwriting-OCR-v2
+    Card v2 công bố Parquet, truy cập có điều kiện, CC BY-NC-ND 4.0 và dẫn đến
+    VietHTR-Line. Chưa xác minh tên trường v2 hay mức trùng giữa các phiên bản.
+    Thư mục nguồn data/private/viet-handwriting-ocr/ theo từng phiên bản.
+
+03  VinText | OCR chữ in trong ảnh hiện trường, bổ trợ layout chữ
+    https://github.com/VinAIResearch/dict-guided#dataset
+    Tác giả cung cấp liên kết Google Drive. Điều khoản giới hạn nghiên cứu hoặc
+    giáo dục, cấm phân phối cả bản gốc lẫn bản sửa đổi và yêu cầu trích dẫn.
+    Bản gốc có bốn điểm đa giác và phiên âm. Bản chuyển đổi dùng COCO, có
+    train.json, test.json và thư mục ảnh tương ứng. Crop phiên âm từ đa giác
+    cho OCR, nhóm theo ảnh gốc và giữ train/test. Kiểm tra ID nhóm và nhãn trước
+    khi chuyển COCO sang layout.
+    Thư mục nguồn data/private/vintext/.
+
+04  ViDocParse | phân tích tài liệu tiếng Việt
+    https://huggingface.co/datasets/GreenNode/VieDocOCR-Benchmark
+    Đường đã xác minh là tập con vidocparse của GreenNode. Card ghi Apache-2.0
+    cho nguồn ViDocParse. Chưa xác minh được liên kết nhà phát hành độc lập.
+    Bản GreenNode yêu cầu chấp nhận điều kiện và giới hạn mục đích đánh giá
+    nghiên cứu. Giữ toàn bộ bản GreenNode ngoài huấn luyện và hiệu chỉnh.
+    Nguồn có PNG và annotation OmniDocBench trong vidocparse/src/, metadata
+    split theo ID trang. JSON có thể là danh sách một phần tử hoặc đối tượng
+    trang với layout_dets, page_info, extra. ViDocParse_test.json gom test
+    cho scorer. Cần chuyển nhãn vùng, tọa độ và phiên âm theo mục tiêu đánh giá.
+    Thư mục nguồn data/private/viedococr-benchmark/vidocparse/.
+
+05  VieDocOCR-Benchmark | đánh giá OCR/parse, gồm chữ viết tay và bảng
+    https://huggingface.co/datasets/GreenNode/VieDocOCR-Benchmark
+    Truy cập có điều kiện. Card nêu điều khoản khác nhau theo tập con và giới
+    hạn đánh giá nghiên cứu. LICENSES.md trả HTTP 401 khi kiểm tra ẩn danh.
+    Manifest có sample_id, subset, image, gt, task, attrs. Meddies có gt_html,
+    handwriting có text và writer, mdpvi và vidocparse có annotation kiểu
+    OmniDocBench. Đọc ground-truth tương ứng và báo metric theo tập con.
+    Đối chiếu exclude_from_training.json và nguồn HANDS-VNOnDB/ViDocParse nếu
+    dùng nguồn liên quan để huấn luyện hay hiệu chỉnh.
+    Thư mục nguồn data/private/viedococr-benchmark/.
+
+06  DocLayNet | bố cục trang, nguồn bổ trợ đa lĩnh vực
+    https://github.com/DS4SD/DocLayNet#download
+    https://huggingface.co/datasets/docling-project/DocLayNet#licensing-information
+    Core archive công khai của tác giả. Dataset card ghi CDLA-Permissive-1.0.
+    COCO/{train,val,test}.json và PNG/. doc_name là tên tài liệu nguồn trong
+    bản ghi ảnh. Bbox COCO theo x, y, w, h trên PNG. Bảo toàn split chính thức
+    qua bước chuẩn hoá, kiểm tra giao doc_name và ánh xạ lớp sang label của dự án.
+    Thư mục nguồn data/private/doclaynet/.
+
+07  PubTables-1M | phát hiện bảng và nhận dạng cấu trúc, nguồn bổ trợ
+    https://github.com/microsoft/table-transformer#training-and-evaluation-data
+    https://huggingface.co/datasets/bsmock/pubtables-1m
+    Kho bản tải do tác giả liên kết công bố CDLA-Permissive-2.0 cho dataset.
+    Trang/crop bảng là JPG, nhãn phát hiện/cấu trúc là XML PASCAL VOC theo split.
+    JSON từ ảnh chứa text và tọa độ từ. JSON annotation PDF dùng hệ tọa độ PDF.
+    Chuẩn hoá VOC sang bbox pixel của ảnh tương ứng và nhóm theo PDF nguồn.
+    Giữ nhãn hàng/cột/ô đầy đủ nếu dùng cho benchmark cấu trúc.
+    Thư mục nguồn data/private/pubtables-1m/.
+
+08  HANDS-VNOnDB | OCR chữ viết tay trực tuyến
+    https://tc11.cvc.uab.es/datasets/HANDS-VNOnDB_1/
+    TC-11 liệt kê bản paragraph và line. Nhóm tác giả giới hạn nghiên cứu
+    và yêu cầu liên hệ khi dùng thương mại. InkML có writer ID, vệt bút và
+    ground truth. Render vệt bút sang ảnh cho OCR, nhóm theo writer ID, kiểm
+    tra split công bố và loại writer của benchmark VieDocOCR nếu dùng để train.
+    Thư mục nguồn data/private/hands-vnondb/.
+
+09  Vietnamese Legal Corpus | văn bản nguồn cho từ vựng hoặc tổng hợp
+    https://huggingface.co/datasets/longstnguyen/vlsp2025-legal-corpus
+    Ứng viên có định danh cụ thể là VLSP 2025 Vietnamese Legal Corpus của URA.
+    Truy cập có điều kiện, CC BY-NC-SA 4.0 cho nghiên cứu phi thương mại và
+    phải trích dẫn bài báo. Parquet có một split train, metadata (gồm Id và
+    DocIdentity), các đoạn theo chương/điều. Dùng ID tài liệu khi tạo fixture.
+    Dữ liệu văn bản cần render và sinh nhãn nếu đưa vào OCR/layout/order.
+    Thư mục nguồn data/private/vietnamese-legal-corpus/.
+
+10  Self-curated PDFs | PDF tiếng Việt tự thu thập, OCR/bố cục/thứ tự trang
+    Nguồn là tài liệu người dùng có quyền xử lý. Ghi xuất xứ và điều khoản theo
+    từng tài liệu. Đặt file trong inputs/ hoặc data/private/self-curated-pdfs/.
+    Rasterize từng PDF bằng pages. Đầu ra có PNG 144 dpi và pages.json với
+    image, rank, text trích từ PDF nếu có và layout vector placeholder.
+    Với order, bọc các trang trong một record pages, thêm group_id tài liệu
+    và split. Gán nhãn layout và phiên âm OCR tương ứng khi cần. PDF scan
+    cần phiên âm được kiểm tra thay cho phần text trích tự động.
+
+11  Synthetic docs | fixture tiếng Việt cho OCR/layout/order
+    Nguồn nội bộ data/synthetic_generator.py. Sinh ảnh trang, crop dòng và
+    manifest ocr.jsonl, layout.jsonl, order.jsonl, demo.json. Ghi seed, số tài
+    liệu, số trang và hiệu ứng. Kết quả kiểm thử tổng hợp báo riêng dữ liệu thật.
+    .venv/bin/python -m data.synthetic_generator --out outputs/synthetic --documents 6 --pages 2 --seed 42
+
+LỆNH CHUẨN BỊ
+Thay DATASET, REF, GLOB, SOURCE, OUT, TASK, IMAGE_ROOT, PDF bằng giá trị đã
+đối chiếu. Chọn revision cố định và đúng tên file. Với dataset có điều kiện,
+chấp nhận điều khoản trên card và đăng nhập trước. Chỉ tải khi chủ động chạy.
+
+.venv/bin/python -m data.prepare_datasets download-hf DATASET --revision REF --include 'GLOB' --out data/private/DATASET
+.venv/bin/python -m data.prepare_datasets import --source SOURCE --out OUT --task TASK --image-root IMAGE_ROOT
+.venv/bin/python -m data.prepare_datasets import --source SOURCE --out OUT --task ocr --image-root IMAGE_ROOT --field-map '{"image_path":"image","transcription":"text","document_id":"group_id"}'
+.venv/bin/python -m data.prepare_datasets import --source SOURCE --out OUT --task layout --image-root IMAGE_ROOT --coco
+.venv/bin/python -m data.prepare_datasets pages PDF OUT
+
+Import nhận danh sách JSON, JSONL, CSV hoặc Parquet sau khi chuẩn hoá dữ liệu
+nguồn. image trỏ tới ảnh cục bộ đã tồn tại. OCR cần image, text và có thể khai
+báo handwritten. Layout cần image, regions với label và bbox xyxy theo pixel.
+Order cần pages chứa image, text, layout và rank từ 0 theo thứ tự trang gốc.
+Manifest có group_id và split train/val/test. Nếu để CLI tự chia, cung cấp ít
+nhất ba nhóm và bỏ split ở tất cả bản ghi. --field-map dùng tên trường nguồn
+sang tên chuẩn, hoặc tên lớp nguồn sang lớp chuẩn cùng --coco. Chế độ --coco tự
+chia theo ID nhóm của ảnh. Với COCO có split chính thức, chuyển records sang
+manifest JSONL với split tương ứng trước khi nhập để bảo toàn phân hoạch.

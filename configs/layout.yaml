@@ -1,0 +1,21 @@
+manifest: Datasets/prepared/layout.jsonl
+model: {}
+training:
+  seed: 42
+  epochs: 12
+  lr: 0.001
+  weight_decay: 0.01
+  patience: 4
+  grad_clip: 1.0
+options:
+  score_threshold: 0.1
+  max_detections: 32
+loss:
+  class: 1.0
+  bbox: 5.0
+  giou: 2.0
+  style: 1.0
+  font: 0.5
+  parent: 0.5
+  structure: 1.0
+  proposal: 1.0

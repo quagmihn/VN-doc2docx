@@ -1,0 +1,20 @@
+page_size: [256, 320]
+line_width: 640
+ocr_batch_size: 8
+deskew: false
+layout:
+  score_threshold: 0.25
+  max_detections: 48
+ocr:
+  max_length: 96
+  beam_size: 2
+order:
+  max_pages_per_chunk: 24
+  beam_width: 8
+  top_k: 3
+fusion:
+  mode: adaptive
+  priors: [1, 1, 1]
+  temperatures: [1, 1, 1]
+  gating_strength: 1.0
+uncertain_threshold: 0.65

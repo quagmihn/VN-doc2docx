@@ -1,0 +1,18 @@
+manifest: Datasets/prepared/ocr.jsonl
+model: {}
+training:
+  seed: 42
+  epochs: 12
+  lr: 0.001
+  weight_decay: 0.01
+  patience: 4
+  grad_clip: 1.0
+options:
+  max_length: 40
+  beam_size: 1
+loss:
+  recognition: 1.0
+  diacritic: 1.0
+  base: 0.2
+  shape: 0.2
+  tone: 0.3

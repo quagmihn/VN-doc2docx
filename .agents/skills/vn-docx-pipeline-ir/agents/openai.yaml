@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pipeline IR VN-Doc2Docx"
+  short_description: "Kiểm tra hợp đồng giữa các stage xử lý"
+  default_prompt: "Dùng $vn-docx-pipeline-ir để kiểm tra lỗi bbox của bảng sau deskew."
